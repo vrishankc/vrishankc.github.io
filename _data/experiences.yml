@@ -8,6 +8,21 @@
 #   tags        - tools/methods, shown as chips
 #   current     - true to show a "current" badge
 
+- org: MIT EECS · Broad Institute of MIT and Harvard · Eric and Wendy Schmidt Center
+  role: Undergraduate Researcher, Caroline Uhler Lab
+  dates: Nov 2026 – Present
+  location: Cambridge, MA
+  current: true
+  summary: Vision-language models and multimodal AI assistants for laboratory science.
+  highlights:
+    - Developing vision-language models that learn laboratory procedures from egocentric (first-person) smart-glasses video of expert scientists.
+    - Evaluating how well multimodal models understand experimental workflows, toward AI assistants that guide and document experiments.
+    - Working with machine learning researchers on model development and evaluation, alongside experimental collaborators.
+  more:
+    - Focus on multimodal learning from video and language for AI-for-science applications.
+    - Part of the lab's effort to bring AI assistance into day-to-day laboratory workflows.
+  tags: [Python, PyTorch, Vision-language models, Multimodal learning, Video understanding, Model evaluation, AI for science]
+
 - org: Broad Institute of MIT and Harvard · Massachusetts General Hospital
   role: Undergraduate Researcher, Vázquez-García Lab
   dates: Sep 2025 – Present

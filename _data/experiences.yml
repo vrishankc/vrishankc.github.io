@@ -10,10 +10,10 @@
 
 - org: MIT EECS · Broad Institute of MIT and Harvard · Eric and Wendy Schmidt Center
   role: Undergraduate Researcher, Caroline Uhler Lab
-  dates: Nov 2026 – Present
+  dates: Dec 2026 – Present
   location: Cambridge, MA
   current: true
-  summary: Vision-language models and multimodal AI assistants for laboratory science.
+  summary: Developing and evaluating vision-language models for egocentric scene understanding
   highlights:
     - Developing vision-language models that learn laboratory procedures from egocentric (first-person) smart-glasses video of expert scientists.
     - Evaluating how well multimodal models understand experimental workflows, toward AI assistants that guide and document experiments.
@@ -22,6 +22,19 @@
     - Focus on multimodal learning from video and language for AI-for-science applications.
     - Part of the lab's effort to bring AI assistance into day-to-day laboratory workflows.
   tags: [Python, PyTorch, Vision-language models, Multimodal learning, Video understanding, Model evaluation, AI for science]
+
+- org: Convexia · Y Combinator S25 Batch
+  role: Machine Learning Engineering Consultant
+  dates: Dec 2026 - Present
+  location: Remote
+  current : true
+  summary : Recursive language model (RLM) Agents
+  highlights:
+    - Auditing architecture & codebase of a multi-stage recursive agent system for patient-specific drug repurposing hypothesis generation.
+    - Assessing the system's mechanism reasoning, drug selection, and pharmacokinetics, and advising on benchmark and eval design.
+  more:
+    - Working with a team of six to coordinate development of drug repurposing tech stack.
+  tags: [Recursive agents, PyTorch, Model reasoning, Benchmarking, Data Ablation, Multi-agent reinforcement learning]
 
 - org: Broad Institute of MIT and Harvard · Massachusetts General Hospital
   role: Undergraduate Researcher, Vázquez-García Lab

@@ -27,8 +27,8 @@
   role: Machine Learning Engineering Consultant
   dates: Dec 2026 - Present
   location: Remote
-  current : true
-  summary : Recursive language model (RLM) Agents
+  current: true
+  summary: Recursive language model (RLM) Agents
   highlights:
     - Auditing architecture & codebase of a multi-stage recursive agent system for patient-specific drug repurposing hypothesis generation.
     - Assessing the system's mechanism reasoning, drug selection, and pharmacokinetics, and advising on benchmark and eval design.

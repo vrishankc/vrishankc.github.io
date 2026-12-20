@@ -23,8 +23,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! My name is Vrishank, and I'm an undergraduate at MIT majoring in Computer Science, with minors in Mathematics and Biology. I'm passionate about ML research, specifically surrounding multimodal representation learning, foundation models, and multi-agent RL. Currently, I work on developing vision-language models for egocentric understanding of physical laboratories with Professor Caroline Uhler's Lab, across MIT's Department of Electrical Engineering & Computer Science and the Eric and Wendy Schmidt Center of the Broad Institute. Previously, I conducted genomics and biomedical informatics research with Professor Ignacio Vázquez-García at the Broad Institute of MIT and Harvard, Harvard Medical School, and Massachusetts General Hospital, and more recently worked on neonatal foundation models at Stanford's Department of Biomedical Data Science.
+Hi! I'm Vrishank, an undergraduate at MIT studying Computer Science, with minors in Mathematics and Biology. I'm interested in machine learning research, especially multimodal representation learning, foundation models, and multi-agent RL.
 
-Outside of research and engineering, I love to play tennis, try new recipes, and [sing](https://www.instagram.com/vrosings).
+I currently work in [Caroline Uhler](https://www.carolineuhler.com/)'s lab at MIT EECS and the Eric and Wendy Schmidt Center at the Broad Institute, building vision-language models for egocentric understanding of physical labs. Before that, I worked on neonatal foundation models with [Nima Aghaeepour](https://nalab.stanford.edu) at Stanford's Department of Biomedical Data Science, and on genomics and biomedical informatics with [Ignacio Vázquez-García](https://vazquezgarcialab.mgh.harvard.edu) at the Broad Institute, Harvard Medical School, and Massachusetts General Hospital.
 
-Feel free to contact me at [vrishank@mit.edu](mailto:vrishank@mit.edu)! I'd love to chat.
+Outside of research, I love playing tennis, trying new recipes, and [singing](https://www.instagram.com/vrosings).
+
+Feel free to reach out at [vrishank@mit.edu](mailto:vrishank@mit.edu). I'd love to chat!

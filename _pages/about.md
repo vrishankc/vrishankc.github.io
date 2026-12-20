@@ -23,7 +23,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! My name is Vrishank, and I'm a rising sophomore at MIT majoring in Computer Science, with minors in Mathematics and Biology. I'm passionate about ML research, specifically surrounding multimodal representation learning, foundation models, and multi-agent RL. Currently, I conduct research across the Broad Institute of MIT and Harvard, Harvard Medical School, and Massachusetts General Hospital, and was recently at Stanford's Department of Biomedical Data Science.
+Hi! My name is Vrishank, and I'm an undergraduate at MIT majoring in Computer Science, with minors in Mathematics and Biology. I'm passionate about ML research, specifically surrounding multimodal representation learning, foundation models, and multi-agent RL. Currently, I work on developing vision-language models for egocentric understanding of physical laboratories with Professor Caroline Uhler's Lab, across MIT's Department of Electrical Engineering & Computer Science and the Eric and Wendy Schmidt Center of the Broad Institute. Previously, I conducted genomics and biomedical informatics research with Professor Ignacio Vázquez-García at the Broad Institute of MIT and Harvard, Harvard Medical School, and Massachusetts General Hospital, and more recently worked on neonatal foundation models at Stanford's Department of Biomedical Data Science.
 
 Outside of research and engineering, I love to play tennis, try new recipes, and [sing](https://www.instagram.com/vrosings).
 
